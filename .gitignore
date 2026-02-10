@@ -1,5 +1,26 @@
-# Prerequisites
-*.d
+# Build output
+out/
+build/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude
+.claude/
 
 # Compiled Object files
 *.slo
@@ -22,10 +43,6 @@
 *.dylib
 *.dll
 
-# Fortran module files
-*.mod
-*.smod
-
 # Compiled Static libraries
 *.lai
 *.la
@@ -37,5 +54,8 @@
 *.out
 *.app
 
-# debug information files
+# Prerequisites
+*.d
+
+# Debug information
 *.dwo
